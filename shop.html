@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Shop the Redtape GenZ Collection – Browse streetwear sneakers with filters and quick view.">
+    <title>Shop – Redtape GenZ Footwear</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-logo">RED<span>TAPE</span></div>
+        <div class="preloader-bar"></div>
+    </div>
+    <div class="custom-cursor"></div>
+
+    <!-- Nav -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">RED<span>TAPE</span></a>
+            <div class="nav-links"><a href="index.html">Home</a><a href="shop.html" class="active">Shop</a><a
+                    href="about.html">About</a>
+                <div class="nav-cart"><i class="fas fa-shopping-bag"></i><span class="cart-count">0</span></div>
+            </div>
+            <div class="nav-hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="shop-layout">
+            <div style="grid-column:1/-1;">
+                <div class="section-tag" data-aos="fade-right">The Collection</div>
+                <h2 class="section-title" data-aos="fade-right"
+                    style="text-align:left;font-size:2.5rem;margin-bottom:20px;">All <span>Sneakers</span></h2>
+                <button class="filter-toggle-mobile">☰ Show Filters</button>
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="filter-sidebar" data-aos="fade-right">
+                <div class="filter-header">
+                    <h3><i class="fas fa-sliders-h"></i> Filters</h3><span class="filter-clear">Clear All</span>
+                </div>
+                <div class="filter-group">
+                    <h4>Category</h4>
+                    <div class="filter-options">
+                        <div class="filter-option active">
+                            <div class="filter-checkbox"></div> All
+                        </div>
+                        <div class="filter-option">
+                            <div class="filter-checkbox"></div> Runners
+                        </div>
+                        <div class="filter-option">
+                            <div class="filter-checkbox"></div> High Tops
+                        </div>
+                        <div class="filter-option">
+                            <div class="filter-checkbox"></div> Slides
+                        </div>
+                        <div class="filter-option">
+                            <div class="filter-checkbox"></div> Lifestyle
+                        </div>
+                        <div class="filter-option">
+                            <div class="filter-checkbox"></div> Retro
+                        </div>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <h4>Price</h4>
+                    <div class="price-range"><input type="number" class="price-input"
+                            placeholder="Min"><span>–</span><input type="number" class="price-input" placeholder="Max">
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <h4>Size</h4>
+                    <div class="filter-options">
+                        <div class="filter-option">
+                            <div class="filter-checkbox"></div> US 7
+                        </div>
+                        <div class="filter-option">
+                            <div class="filter-checkbox"></div> US 8
+                        </div>
+                        <div class="filter-option">
+                            <div class="filter-checkbox"></div> US 9
+                        </div>
+                        <div class="filter-option">
+                            <div class="filter-checkbox"></div> US 10
+                        </div>
+                        <div class="filter-option">
+                            <div class="filter-checkbox"></div> US 11
+                        </div>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <h4>Color</h4>
+                    <div class="filter-colors">
+                        <div class="color-swatch" style="background:#111"></div>
+                        <div class="color-swatch" style="background:#fff"></div>
+                        <div class="color-swatch" style="background:#ff2e2e"></div>
+                        <div class="color-swatch" style="background:#3b82f6"></div>
+                        <div class="color-swatch" style="background:#22c55e"></div>
+                        <div class="color-swatch" style="background:#a855f7"></div>
+                    </div>
+                </div>
+                <button class="btn btn-primary" style="width:100%;padding:14px;font-size:0.8rem;">Apply Filters</button>
+            </aside>
+
+            <div>
+                <div class="shop-toolbar" data-aos="fade-left">
+                    <span class="shop-result-count">Showing <strong>12</strong> of 36 products</span>
+                    <div class="shop-sort"><label>Sort by:</label><select>
+                            <option value="featured">Featured</option>
+                            <option value="price-low">Price: Low → High</option>
+                            <option value="price-high">Price: High → Low</option>
+                            <option value="name-az">Name: A → Z</option>
+                        </select></div>
+                </div>
+
+                <div class="products-grid" style="transition:opacity .3s ease,transform .3s ease;">
+                    <!-- P1 -->
+                    <div class="product-card" data-aos="fade-up" data-price="129" data-name="Neon Blaze Runner">
+                        <div class="product-image"><img
+                                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop"
+                                alt="Neon Blaze Runner"><img
+                                src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&h=600&fit=crop"
+                                class="product-img-hover"><span class="product-badge">New</span>
+                            <div class="product-actions"><button class="product-action-btn"
+                                    onclick="openQuickView({image:'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800',category:'Runners',name:'Neon Blaze Runner',price:'$129.99',description:'Ultra-lightweight runner with responsive cushioning.'})"><i
+                                        class="fas fa-eye"></i></button><button class="product-action-btn"
+                                    onclick="addToCart(this)"><i class="fas fa-shopping-bag"></i></button><button
+                                    class="product-action-btn"><i class="fas fa-heart"></i></button></div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Runners</div>
+                            <h3 class="product-name">Neon Blaze Runner</h3>
+                            <div class="product-price"><span class="current">$129.99</span><span
+                                    class="original">$179.99</span></div>
+                        </div>
+                    </div>
+                    <!-- P2 -->
+                    <div class="product-card" data-aos="fade-up" data-aos-delay="50" data-price="159"
+                        data-name="Shadow X High">
+                        <div class="product-image"><img
+                                src="https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=600&h=600&fit=crop"
+                                alt="Shadow X High"><img
+                                src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&h=600&fit=crop"
+                                class="product-img-hover"><span class="product-badge">Hot</span>
+                            <div class="product-actions"><button class="product-action-btn"
+                                    onclick="openQuickView({image:'https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=800',category:'High Tops',name:'Shadow X High',price:'$159.99',description:'Premium high-top with padded ankle collar.'})"><i
+                                        class="fas fa-eye"></i></button><button class="product-action-btn"
+                                    onclick="addToCart(this)"><i class="fas fa-shopping-bag"></i></button><button
+                                    class="product-action-btn"><i class="fas fa-heart"></i></button></div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">High Tops</div>
+                            <h3 class="product-name">Shadow X High</h3>
+                            <div class="product-price"><span class="current">$159.99</span></div>
+                        </div>
+                    </div>
+                    <!-- P3 -->
+                    <div class="product-card" data-aos="fade-up" data-aos-delay="100" data-price="99"
+                        data-name="Volt Slide">
+                        <div class="product-image"><img
+                                src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&h=600&fit=crop"
+                                alt="Volt Slide"><img
+                                src="https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=600&h=600&fit=crop"
+                                class="product-img-hover"><span class="product-badge"
+                                style="background:#22c55e">-30%</span>
+                            <div class="product-actions"><button class="product-action-btn"
+                                    onclick="openQuickView({image:'https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800',category:'Slides',name:'Volt Slide',price:'$99.99',description:'Memory foam insoles for ultimate relaxation.'})"><i
+                                        class="fas fa-eye"></i></button><button class="product-action-btn"
+                                    onclick="addToCart(this)"><i class="fas fa-shopping-bag"></i></button><button
+                                    class="product-action-btn"><i class="fas fa-heart"></i></button></div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Slides</div>
+                            <h3 class="product-name">Volt Slide</h3>
+                            <div class="product-price"><span class="current">$99.99</span><span
+                                    class="original">$139.99</span></div>
+                        </div>
+                    </div>
+                    <!-- P4 -->
+                    <div class="product-card" data-aos="fade-up" data-price="189" data-name="Carbon Stealth Pro">
+                        <div class="product-image"><img
+                                src="https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=600&h=600&fit=crop"
+                                alt="Carbon Stealth Pro"><img
+                                src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=600&h=600&fit=crop"
+                                class="product-img-hover"><span class="product-badge">Premium</span>
+                            <div class="product-actions"><button class="product-action-btn"
+                                    onclick="openQuickView({image:'https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800',category:'Lifestyle',name:'Carbon Stealth Pro',price:'$189.99',description:'Carbon fiber-inspired design with next-level cushioning.'})"><i
+                                        class="fas fa-eye"></i></button><button class="product-action-btn"
+                                    onclick="addToCart(this)"><i class="fas fa-shopping-bag"></i></button><button
+                                    class="product-action-btn"><i class="fas fa-heart"></i></button></div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Lifestyle</div>
+                            <h3 class="product-name">Carbon Stealth Pro</h3>
+                            <div class="product-price"><span class="current">$189.99</span></div>
+                        </div>
+                    </div>
+                    <!-- P5 -->
+                    <div class="product-card" data-aos="fade-up" data-aos-delay="50" data-price="149"
+                        data-name="Flux Air Max">
+                        <div class="product-image"><img
+                                src="https://images.unsplash.com/photo-1539185441755-769473a23570?w=600&h=600&fit=crop"
+                                alt="Flux Air Max"><img
+                                src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600&h=600&fit=crop"
+                                class="product-img-hover">
+                            <div class="product-actions"><button class="product-action-btn"
+                                    onclick="openQuickView({image:'https://images.unsplash.com/photo-1539185441755-769473a23570?w=800',category:'Runners',name:'Flux Air Max',price:'$149.99',description:'Air-cushioned sole with breathable knit upper.'})"><i
+                                        class="fas fa-eye"></i></button><button class="product-action-btn"
+                                    onclick="addToCart(this)"><i class="fas fa-shopping-bag"></i></button><button
+                                    class="product-action-btn"><i class="fas fa-heart"></i></button></div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Runners</div>
+                            <h3 class="product-name">Flux Air Max</h3>
+                            <div class="product-price"><span class="current">$149.99</span><span
+                                    class="original">$199.99</span></div>
+                        </div>
+                    </div>
+                    <!-- P6 -->
+                    <div class="product-card" data-aos="fade-up" data-aos-delay="100" data-price="179"
+                        data-name="Midnight Retro OG">
+                        <div class="product-image"><img
+                                src="https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?w=600&h=600&fit=crop"
+                                alt="Midnight Retro OG"><img
+                                src="https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=600&h=600&fit=crop"
+                                class="product-img-hover"><span class="product-badge">Limited</span>
+                            <div class="product-actions"><button class="product-action-btn"
+                                    onclick="openQuickView({image:'https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?w=800',category:'Retro',name:'Midnight Retro OG',price:'$179.99',description:'Old-school silhouette meets new-school materials.'})"><i
+                                        class="fas fa-eye"></i></button><button class="product-action-btn"
+                                    onclick="addToCart(this)"><i class="fas fa-shopping-bag"></i></button><button
+                                    class="product-action-btn"><i class="fas fa-heart"></i></button></div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Retro</div>
+                            <h3 class="product-name">Midnight Retro OG</h3>
+                            <div class="product-price"><span class="current">$179.99</span></div>
+                        </div>
+                    </div>
+                    <!-- P7 -->
+                    <div class="product-card" data-aos="fade-up" data-price="109" data-name="Cloud Walker Lite">
+                        <div class="product-image"><img
+                                src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600&h=600&fit=crop"
+                                alt="Cloud Walker Lite"><img
+                                src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=600&h=600&fit=crop"
+                                class="product-img-hover">
+                            <div class="product-actions"><button class="product-action-btn"
+                                    onclick="openQuickView({image:'https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800',category:'Lifestyle',name:'Cloud Walker Lite',price:'$109.99',description:'Featherweight sneaker with ultra-soft midsole.'})"><i
+                                        class="fas fa-eye"></i></button><button class="product-action-btn"
+                                    onclick="addToCart(this)"><i class="fas fa-shopping-bag"></i></button><button
+                                    class="product-action-btn"><i class="fas fa-heart"></i></button></div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Lifestyle</div>
+                            <h3 class="product-name">Cloud Walker Lite</h3>
+                            <div class="product-price"><span class="current">$109.99</span></div>
+                        </div>
+                    </div>
+                    <!-- P8 -->
+                    <div class="product-card" data-aos="fade-up" data-aos-delay="50" data-price="199"
+                        data-name="Apex Predator X">
+                        <div class="product-image"><img
+                                src="https://images.unsplash.com/photo-1556048219-bb6978360b84?w=600&h=600&fit=crop"
+                                alt="Apex Predator X"><img
+                                src="https://images.unsplash.com/photo-1579338559194-a162d19bf842?w=600&h=600&fit=crop"
+                                class="product-img-hover"><span class="product-badge">Exclusive</span>
+                            <div class="product-actions"><button class="product-action-btn"
+                                    onclick="openQuickView({image:'https://images.unsplash.com/photo-1556048219-bb6978360b84?w=800',category:'High Tops',name:'Apex Predator X',price:'$199.99',description:'Limited edition with reactive grip sole.'})"><i
+                                        class="fas fa-eye"></i></button><button class="product-action-btn"
+                                    onclick="addToCart(this)"><i class="fas fa-shopping-bag"></i></button><button
+                                    class="product-action-btn"><i class="fas fa-heart"></i></button></div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">High Tops</div>
+                            <h3 class="product-name">Apex Predator X</h3>
+                            <div class="product-price"><span class="current">$199.99</span></div>
+                        </div>
+                    </div>
+                    <!-- P9 -->
+                    <div class="product-card" data-aos="fade-up" data-aos-delay="100" data-price="89"
+                        data-name="Street Dash Lo">
+                        <div class="product-image"><img
+                                src="https://images.unsplash.com/photo-1465453869711-7e174808ace9?w=600&h=600&fit=crop"
+                                alt="Street Dash Lo"><img
+                                src="https://images.unsplash.com/photo-1603808033192-082d6919d3e1?w=600&h=600&fit=crop"
+                                class="product-img-hover"><span class="product-badge"
+                                style="background:#22c55e">-40%</span>
+                            <div class="product-actions"><button class="product-action-btn"
+                                    onclick="openQuickView({image:'https://images.unsplash.com/photo-1465453869711-7e174808ace9?w=800',category:'Runners',name:'Street Dash Lo',price:'$89.99',description:'Minimalist racer with maximum speed potential.'})"><i
+                                        class="fas fa-eye"></i></button><button class="product-action-btn"
+                                    onclick="addToCart(this)"><i class="fas fa-shopping-bag"></i></button><button
+                                    class="product-action-btn"><i class="fas fa-heart"></i></button></div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Runners</div>
+                            <h3 class="product-name">Street Dash Lo</h3>
+                            <div class="product-price"><span class="current">$89.99</span><span
+                                    class="original">$149.99</span></div>
+                        </div>
+                    </div>
+                    <!-- P10 -->
+                    <div class="product-card" data-aos="fade-up" data-price="169" data-name="Zenith Platform">
+                        <div class="product-image"><img
+                                src="https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=600&h=600&fit=crop"
+                                alt="Zenith Platform"><img
+                                src="https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?w=600&h=600&fit=crop"
+                                class="product-img-hover"><span class="product-badge">Trending</span>
+                            <div class="product-actions"><button class="product-action-btn"
+                                    onclick="openQuickView({image:'https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=800',category:'Lifestyle',name:'Zenith Platform',price:'$169.99',description:'Chunky sole for maximum style impact.'})"><i
+                                        class="fas fa-eye"></i></button><button class="product-action-btn"
+                                    onclick="addToCart(this)"><i class="fas fa-shopping-bag"></i></button><button
+                                    class="product-action-btn"><i class="fas fa-heart"></i></button></div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Lifestyle</div>
+                            <h3 class="product-name">Zenith Platform</h3>
+                            <div class="product-price"><span class="current">$169.99</span></div>
+                        </div>
+                    </div>
+                    <!-- P11 -->
+                    <div class="product-card" data-aos="fade-up" data-aos-delay="50" data-price="139"
+                        data-name="Vortex Knit 2.0">
+                        <div class="product-image"><img
+                                src="https://images.unsplash.com/photo-1552346154-21d32810aba3?w=600&h=600&fit=crop"
+                                alt="Vortex Knit"><img
+                                src="https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=600&h=600&fit=crop"
+                                class="product-img-hover">
+                            <div class="product-actions"><button class="product-action-btn"
+                                    onclick="openQuickView({image:'https://images.unsplash.com/photo-1552346154-21d32810aba3?w=800',category:'Runners',name:'Vortex Knit 2.0',price:'$139.99',description:'Full-knit sock-like fit with responsive foam.'})"><i
+                                        class="fas fa-eye"></i></button><button class="product-action-btn"
+                                    onclick="addToCart(this)"><i class="fas fa-shopping-bag"></i></button><button
+                                    class="product-action-btn"><i class="fas fa-heart"></i></button></div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Runners</div>
+                            <h3 class="product-name">Vortex Knit 2.0</h3>
+                            <div class="product-price"><span class="current">$139.99</span><span
+                                    class="original">$169.99</span></div>
+                        </div>
+                    </div>
+                    <!-- P12 -->
+                    <div class="product-card" data-aos="fade-up" data-aos-delay="100" data-price="219"
+                        data-name="Titan Force One">
+                        <div class="product-image"><img
+                                src="https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=600&h=600&fit=crop"
+                                alt="Titan Force One"><img
+                                src="https://images.unsplash.com/photo-1618898909019-010e4e234c55?w=600&h=600&fit=crop"
+                                class="product-img-hover"><span class="product-badge">New</span>
+                            <div class="product-actions"><button class="product-action-btn"
+                                    onclick="openQuickView({image:'https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=800',category:'High Tops',name:'Titan Force One',price:'$219.99',description:'The ultimate statement piece with reinforced construction.'})"><i
+                                        class="fas fa-eye"></i></button><button class="product-action-btn"
+                                    onclick="addToCart(this)"><i class="fas fa-shopping-bag"></i></button><button
+                                    class="product-action-btn"><i class="fas fa-heart"></i></button></div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">High Tops</div>
+                            <h3 class="product-name">Titan Force One</h3>
+                            <div class="product-price"><span class="current">$219.99</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pagination" data-aos="fade-up">
+                    <button class="page-btn active">1</button><button class="page-btn">2</button><button
+                        class="page-btn">3</button><button class="page-btn"><i
+                            class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-logo">RED<span>TAPE</span></div>
+                    <p>Bold streetwear footwear for Gen Z.</p>
+                    <div class="footer-socials"><a href="#" class="footer-social-link"><i
+                                class="fab fa-instagram"></i></a><a href="#" class="footer-social-link"><i
+                                class="fab fa-twitter"></i></a><a href="#" class="footer-social-link"><i
+                                class="fab fa-tiktok"></i></a><a href="#" class="footer-social-link"><i
+                                class="fab fa-youtube"></i></a></div>
+                </div>
+                <div class="footer-column">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="shop.html">New Arrivals</a></li>
+                        <li><a href="shop.html">Best Sellers</a></li>
+                        <li><a href="shop.html">Runners</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="about.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Redtape. All rights reserved.</p>
+                <div class="footer-bottom-links"><a href="#">Privacy</a><a href="#">Terms</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal-overlay"><button class="modal-close"><i class="fas fa-times"></i></button>
+        <div class="modal">
+            <div class="modal-image"><img src="" alt="Preview"></div>
+            <div class="modal-content">
+                <div class="modal-category">Category</div>
+                <h2 class="modal-title">Product</h2>
+                <div class="modal-price">$0</div>
+                <p class="modal-description">Description</p>
+                <h4
+                    style="font-size:.85rem;color:var(--text-secondary);margin-bottom:12px;text-transform:uppercase;letter-spacing:2px;">
+                    Select Size</h4>
+                <div class="modal-sizes">
+                    <div class="modal-size">US 7</div>
+                    <div class="modal-size">US 8</div>
+                    <div class="modal-size selected">US 9</div>
+                    <div class="modal-size">US 10</div>
+                    <div class="modal-size">US 11</div>
+                </div><button class="btn btn-primary modal-add-cart" onclick="addToCart(this)"><i
+                        class="fas fa-shopping-bag"></i> Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <button class="scroll-top"><i class="fas fa-chevron-up"></i></button>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

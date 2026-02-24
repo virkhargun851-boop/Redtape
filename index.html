@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Redtape GenZ Collection – Step into the future of streetwear footwear. Bold, trendy sneakers for the new generation.">
+  <title>Redtape – GenZ Streetwear Footwear</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader">
+    <div class="preloader-logo">RED<span>TAPE</span></div>
+    <div class="preloader-bar"></div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">RED<span>TAPE</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <div class="nav-cart" onclick="document.querySelector('.modal-overlay')?.classList.remove('active')">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count">0</span>
+        </div>
+      </div>
+      <div class="nav-hamburger" id="navHamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====================== HERO SECTION ====================== -->
+  <section class="hero">
+    <div class="hero-shapes">
+      <div class="hero-shape"></div>
+      <div class="hero-shape"></div>
+      <div class="hero-shape"></div>
+      <div class="hero-shape"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-tag">🔥 New Collection 2026</div>
+      <h1 class="hero-title">
+        <span class="line">Step Into</span>
+        <span class="line"><span class="highlight">The Future</span></span>
+        <span class="line"><span class="outline-text">Redtape</span> GenZ</span>
+      </h1>
+      <p class="hero-subtitle">Bold. Fearless. Unapologetic. Discover sneakers crafted for the generation that rewrites the rules.</p>
+      <div class="hero-buttons">
+        <a href="shop.html" class="btn btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+        <a href="about.html" class="btn btn-outline">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ====================== BRAND MARQUEE ====================== -->
+  <section class="brand-marquee">
+    <div class="marquee-track">
+      <div class="marquee-item">Streetwear <span class="dot"></span> Sneakers <span class="dot"></span> Redtape <span class="dot"></span> Gen Z <span class="dot"></span> Bold Style <span class="dot"></span> Future Ready <span class="dot"></span></div>
+      <div class="marquee-item">Streetwear <span class="dot"></span> Sneakers <span class="dot"></span> Redtape <span class="dot"></span> Gen Z <span class="dot"></span> Bold Style <span class="dot"></span> Future Ready <span class="dot"></span></div>
+    </div>
+  </section>
+
+  <!-- ====================== FEATURED PRODUCTS ====================== -->
+  <section class="highlights" id="featured" style="padding: 100px 0;">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-tag">Trending Now</div>
+        <h2 class="section-title">Featured <span>Collection</span></h2>
+        <p class="section-subtitle">Handpicked favorites from the latest drops. Limited stock, unlimited vibes.</p>
+      </div>
+
+      <div class="products-grid">
+
+        <!-- Product 1 -->
+        <div class="product-card" data-aos="fade-up" data-aos-delay="0" data-price="129" data-name="Neon Blaze Runner">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop" alt="Neon Blaze Runner">
+            <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&h=600&fit=crop" alt="Neon Blaze Runner Alt" class="product-img-hover">
+            <span class="product-badge">New</span>
+            <div class="product-actions">
+              <button class="product-action-btn" onclick="openQuickView({image:'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800',category:'Runners',name:'Neon Blaze Runner',price:'$129.99',description:'Ultra-lightweight runner with responsive cushioning and a bold neon colorway. Built for the streets and designed for speed.'})"><i class="fas fa-eye"></i></button>
+              <button class="product-action-btn" onclick="addToCart(this)"><i class="fas fa-shopping-bag"></i></button>
+              <button class="product-action-btn"><i class="fas fa-heart"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Runners</div>
+            <h3 class="product-name">Neon Blaze Runner</h3>
+            <div class="product-price">
+              <span class="current">$129.99</span>
+              <span class="original">$179.99</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card" data-aos="fade-up" data-aos-delay="100" data-price="159" data-name="Shadow X High">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=600&h=600&fit=crop" alt="Shadow X High">
+            <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&h=600&fit=crop" alt="Shadow X High Alt" class="product-img-hover">
+            <span class="product-badge">Hot</span>
+            <div class="product-actions">
+              <button class="product-action-btn" onclick="openQuickView({image:'https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=800',category:'High Tops',name:'Shadow X High',price:'$159.99',description:'Dominate the streets with this high-top icon. Premium leather upper with padded ankle collar for all-day comfort.'})"><i class="fas fa-eye"></i></button>
+              <button class="product-action-btn" onclick="addToCart(this)"><i class="fas fa-shopping-bag"></i></button>
+              <button class="product-action-btn"><i class="fas fa-heart"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">High Tops</div>
+            <h3 class="product-name">Shadow X High</h3>
+            <div class="product-price">
+              <span class="current">$159.99</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card" data-aos="fade-up" data-aos-delay="200" data-price="99" data-name="Volt Slide">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&h=600&fit=crop" alt="Volt Slide">
+            <img src="https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=600&h=600&fit=crop" alt="Volt Slide Alt" class="product-img-hover">
+            <span class="product-badge" style="background:#22c55e">-30%</span>
+            <div class="product-actions">
+              <button class="product-action-btn" onclick="openQuickView({image:'https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800',category:'Slides',name:'Volt Slide',price:'$99.99',description:'Ultra-comfy slides with memory foam insoles. Perfect for post-workout recovery or lazy weekend vibes.'})"><i class="fas fa-eye"></i></button>
+              <button class="product-action-btn" onclick="addToCart(this)"><i class="fas fa-shopping-bag"></i></button>
+              <button class="product-action-btn"><i class="fas fa-heart"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Slides</div>
+            <h3 class="product-name">Volt Slide</h3>
+            <div class="product-price">
+              <span class="current">$99.99</span>
+              <span class="original">$139.99</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card" data-aos="fade-up" data-aos-delay="0" data-price="189" data-name="Carbon Stealth Pro">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=600&h=600&fit=crop" alt="Carbon Stealth Pro">
+            <img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=600&h=600&fit=crop" alt="Carbon Stealth Pro Alt" class="product-img-hover">
+            <span class="product-badge">Premium</span>
+            <div class="product-actions">
+              <button class="product-action-btn" onclick="openQuickView({image:'https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800',category:'Lifestyle',name:'Carbon Stealth Pro',price:'$189.99',description:'Carbon fiber-inspired design meets next-level comfort. The statement piece your collection is missing.'})"><i class="fas fa-eye"></i></button>
+              <button class="product-action-btn" onclick="addToCart(this)"><i class="fas fa-shopping-bag"></i></button>
+              <button class="product-action-btn"><i class="fas fa-heart"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Lifestyle</div>
+            <h3 class="product-name">Carbon Stealth Pro</h3>
+            <div class="product-price">
+              <span class="current">$189.99</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card" data-aos="fade-up" data-aos-delay="100" data-price="149" data-name="Flux Air Max">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1539185441755-769473a23570?w=600&h=600&fit=crop" alt="Flux Air Max">
+            <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600&h=600&fit=crop" alt="Flux Air Max Alt" class="product-img-hover">
+            <div class="product-actions">
+              <button class="product-action-btn" onclick="openQuickView({image:'https://images.unsplash.com/photo-1539185441755-769473a23570?w=800',category:'Runners',name:'Flux Air Max',price:'$149.99',description:'Air-cushioned sole with breathable knit upper. Your feet deserve this level of cloud-walking comfort.'})"><i class="fas fa-eye"></i></button>
+              <button class="product-action-btn" onclick="addToCart(this)"><i class="fas fa-shopping-bag"></i></button>
+              <button class="product-action-btn"><i class="fas fa-heart"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Runners</div>
+            <h3 class="product-name">Flux Air Max</h3>
+            <div class="product-price">
+              <span class="current">$149.99</span>
+              <span class="original">$199.99</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card" data-aos="fade-up" data-aos-delay="200" data-price="179" data-name="Midnight Retro OG">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?w=600&h=600&fit=crop" alt="Midnight Retro OG">
+            <img src="https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=600&h=600&fit=crop" alt="Midnight Retro OG Alt" class="product-img-hover">
+            <span class="product-badge">Limited</span>
+            <div class="product-actions">
+              <button class="product-action-btn" onclick="openQuickView({image:'https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?w=800',category:'Retro',name:'Midnight Retro OG',price:'$179.99',description:'Old-school silhouette meets new-school tech. Retro vibes with modern performance materials.'})"><i class="fas fa-eye"></i></button>
+              <button class="product-action-btn" onclick="addToCart(this)"><i class="fas fa-shopping-bag"></i></button>
+              <button class="product-action-btn"><i class="fas fa-heart"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Retro</div>
+            <h3 class="product-name">Midnight Retro OG</h3>
+            <div class="product-price">
+              <span class="current">$179.99</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== HIGHLIGHTS ====================== -->
+  <section class="highlights" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-tag">Why Redtape?</div>
+        <h2 class="section-title">Built For <span>The Bold</span></h2>
+      </div>
+      <div class="highlights-grid">
+        <div class="highlight-card" data-aos="fade-up">
+          <div class="highlight-icon">🚀</div>
+          <h3>Next-Gen Comfort</h3>
+          <p>Engineered with cloud-foam technology and adaptive fit systems for all-day wearability.</p>
+        </div>
+        <div class="highlight-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="highlight-icon">♻️</div>
+          <h3>Eco-Conscious</h3>
+          <p>Sustainably sourced materials and carbon-neutral shipping. Style that doesn't cost the planet.</p>
+        </div>
+        <div class="highlight-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="highlight-icon">🎨</div>
+          <h3>Bold Designs</h3>
+          <p>Curated by street culture designers worldwide. Every pair tells a story of rebellion and creativity.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== TESTIMONIALS ====================== -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-tag">Reviews</div>
+        <h2 class="section-title">What The <span>Community</span> Says</h2>
+      </div>
+      <div class="testimonials-slider" data-aos="fade-up">
+        <div class="testimonial-track">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"These sneakers are insane! The comfort level is unreal and I get compliments every single time I wear them. Redtape just gets Gen Z."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">AK</div>
+              <div class="testimonial-author-info">
+                <h4>Aarav Kumar</h4>
+                <p>Sneakerhead, Mumbai</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"The packaging, the quality, the vibe — everything screams premium. My Neon Blaze Runners are my go-to for literally everything."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">SP</div>
+              <div class="testimonial-author-info">
+                <h4>Sara Patel</h4>
+                <p>Content Creator, Delhi</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Finally a brand that doesn't compromise on style OR comfort. The Carbon Stealth Pros are absolutely fire. 10/10 would recommend."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">RJ</div>
+              <div class="testimonial-author-info">
+                <h4>Rohan Joshi</h4>
+                <p>Streetwear Enthusiast, Bangalore</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-dots">
+          <div class="testimonial-dot active"></div>
+          <div class="testimonial-dot"></div>
+          <div class="testimonial-dot"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== CTA SECTION ====================== -->
+  <section style="padding: 120px 0; text-align: center; position: relative; overflow: hidden;">
+    <div style="position:absolute;width:400px;height:400px;background:radial-gradient(circle,rgba(255,46,46,0.15),transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none;"></div>
+    <div class="container" data-aos="fade-up">
+      <div class="section-tag">Limited Time</div>
+      <h2 class="section-title" style="font-size:3.5rem;margin-bottom:20px;">Ready To Step <span>Up?</span></h2>
+      <p class="section-subtitle" style="margin-bottom:40px;">Join thousands who've already upgraded their sneaker game. Free shipping on orders over $150.</p>
+      <a href="shop.html" class="btn btn-primary" style="font-size:1rem;padding:20px 50px;">Explore The Collection <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- ====================== FOOTER ====================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">RED<span>TAPE</span></div>
+          <p>Step into the future. Bold streetwear footwear designed for Gen Z — where comfort meets culture.</p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="footer-social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="footer-social-link"><i class="fab fa-tiktok"></i></a>
+            <a href="#" class="footer-social-link"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="shop.html">New Arrivals</a></li>
+            <li><a href="shop.html">Best Sellers</a></li>
+            <li><a href="shop.html">Runners</a></li>
+            <li><a href="shop.html">High Tops</a></li>
+            <li><a href="shop.html">Slides</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="about.html">Careers</a></li>
+            <li><a href="about.html">Contact</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Size Guide</a></li>
+            <li><a href="#">FAQs</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Redtape. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick View Modal -->
+  <div class="modal-overlay">
+    <button class="modal-close"><i class="fas fa-times"></i></button>
+    <div class="modal">
+      <div class="modal-image">
+        <img src="" alt="Product Preview">
+      </div>
+      <div class="modal-content">
+        <div class="modal-category">Category</div>
+        <h2 class="modal-title">Product Name</h2>
+        <div class="modal-price">$0.00</div>
+        <p class="modal-description">Description goes here.</p>
+        <h4 style="font-size:0.85rem;color:var(--text-secondary);margin-bottom:12px;text-transform:uppercase;letter-spacing:2px;">Select Size</h4>
+        <div class="modal-sizes">
+          <div class="modal-size">US 7</div>
+          <div class="modal-size">US 8</div>
+          <div class="modal-size selected">US 9</div>
+          <div class="modal-size">US 10</div>
+          <div class="modal-size">US 11</div>
+          <div class="modal-size">US 12</div>
+        </div>
+        <button class="btn btn-primary modal-add-cart" onclick="addToCart(this)">
+          <i class="fas fa-shopping-bag"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top"><i class="fas fa-chevron-up"></i></button>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
